@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mundial FIFA 2026</title>
+
+    <!-- CSS CORRECTO EN FLASK -->
+   <link rel="stylesheet" href="/static/css/style.css">
+
+</head>
+<body>
+
+<header class="hero">
+    <h1>FIXTURE </h1>
+    <h1>FIFA WORLD CUP 2026</h1>
+    <p>Estados Unidos · México · Canadá</p>
+</header>
+
+<nav class="menu">
+    <button onclick="mostrarSeccion('grupos')">Fase de Grupos</button>
+    <button onclick="mostrarSeccion('octavos')">Octavos</button>
+    <button onclick="mostrarSeccion('cuartos')">Cuartos</button>
+    <button onclick="mostrarSeccion('semi')">Semifinales</button>
+    <button onclick="mostrarSeccion('final')">Final</button>
+</nav>
+
+<section id="grupos"></section>
+<section id="octavos"></section>
+<section id="cuartos"></section>
+<section id="semi"></section>
+<section id="final"></section>
+
+<!-- JS CORRECTO -->
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+<!-- TUS BOTONES YA ESTÁN BIEN, DEBEN SER ASÍ -->
+<div style="text-align:center; margin:30px 0;">
+    <button onclick="mostrarSeccion('grupos')">Fase de Grupos</button>
+    <button onclick="mostrarSeccion('octavos')">Octavos</button>
+    <button onclick="mostrarSeccion('cuartos')">Cuartos</button>
+    <button onclick="mostrarSeccion('semi')">Semifinales</button>
+    <button onclick="mostrarSeccion('final')">Final</button>
+</div>
+
+<!-- 🟥 ESTAS SECCIONES SON OBLIGATORIAS, ASEGURATE DE TENERLAS -->
+<section id="grupos" style="display:none; min-height:400px;"></section>
+<section id="octavos" style="display:none; min-height:400px;"></section>
+<section id="cuartos" style="display:none; min-height:400px;"></section>
+<section id="semi" style="display:none; min-height:400px;"></section>
+<section id="final" style="display:none; min-height:400px;"></section>
+
+<!-- TU ARCHIVO JS -->
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+
+</body>
+</html>

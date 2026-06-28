@@ -1,0 +1,215 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    /* ✅ IMAGEN DE FONDO GENERAL - RUTA CORRECTA */
+    background-image: url('/static/images/fondo.pagina');
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: rgba(10, 20, 40, 0.85);
+    background-blend-mode: darken;
+    color:white;
+}
+
+/* ✅ PORTADA: OCUPA TODA LA PANTALLA */
+.hero{
+    min-height: 100vh; 
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:
+    linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url('/static/images/banderas/portada.jpg');
+    background-size:cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    width: 100%;
+}
+
+.hero h1{
+    font-size:5rem;
+    text-align: center;
+}
+
+/* ✅ MENÚ DE BOTONES */
+.menu{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:30px;
+    background:
+    linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url('/static/images/banderas/sssss.jfif');
+    background-size:cover;
+    background-position:center;
+    width: 100%;
+}
+
+.menu button{
+    background:#00b894;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.menu button:hover{
+    transform:scale(1.05);
+}
+
+button{
+    font:inherit;
+}
+
+.btn-borrar{
+    background:#e74c3c;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.btn-borrar:hover{
+    background:#c0392b;
+}
+
+/* ✅ SECCIÓN DE PARTIDOS: AHORA CON TU IMAGEN "pagina" */
+section{
+    padding:30px;
+    /* 👇 NOMBRE EXACTO DE TU ARCHIVO: "pagina" 👇 */
+    background:
+    linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)),
+    url('/static/images/banderas/pagina'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.mensaje{
+    margin-top:20px;
+    color:rgba(255,255,255,.75);
+}
+
+input{
+    width:54px;
+    padding:6px;
+    border:1px solid rgba(255,255,255,.25);
+    border-radius:6px;
+    background:#111831;
+    color:white;
+    text-align:center;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:30px;
+}
+
+th{
+    background:#00b894;
+    padding:15px;
+}
+
+td{
+    padding:12px;
+    border-bottom:1px solid rgba(255,255,255,.1);
+    text-align:center;
+}
+
+tr:hover{
+    background:rgba(255,255,255,.05);
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.5rem;
+    }
+    .menu{
+        flex-direction:column;
+    }
+}
+
+/* Estilos extra para que se vean bien los partidos */
+.lista-partidos {
+    margin-top: 1rem;
+}
+
+.partido {
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.partido h4 {
+    margin: 0 0 0.5rem 0;
+    color: #1a237e;
+}
+
+.partido input {
+    width: 50px;
+    padding: 0.3rem;
+    margin: 0 0.3rem;
+    text-align: center;
+}
+
+.partido button {
+    margin-top: 0.5rem;
+    margin-right: 0.3rem;
+    padding: 0.3rem 0.7rem;
+    font-size: 0.85rem;
+}
+
+/* ✅ Tarjetas SEMITRANSPARENTES para que se vea la imagen de fondo */
+.tarjeta-grupo, 
+div[style*="background:#ffffff"] {
+    background: rgba(255, 255, 255, 0.75) !important; /* Bajé la opacidad para que se vea más la imagen */
+    backdrop-filter: blur(3px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* ✅ ENCABEZADO */
+header {
+    background-image: url('/static/images/portada.jpg'); 
+    background-size: cover; 
+    background-position: center center; 
+    background-repeat: no-repeat; 
+    background-color: rgba(0, 0, 0, 0.6);
+    background-blend-mode: darken;
+    min-height: 300px; 
+    padding: 100px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+header h1 {
+    color: white;
+    font-size: 4rem;
+    text-align: center;
+    margin: 0 0 10px 0;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+}
+
+header p {
+    color: white;
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+h2 {
+    color: #ffffff !important;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
